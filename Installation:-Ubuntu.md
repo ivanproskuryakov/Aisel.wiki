@@ -1,4 +1,4 @@
-**Installing Ubuntu 15.04 on Virtualbox**, download from: http://www.ubuntu.com/download/desktop
+Installing Ubuntu 15.04 on Virtualbox, download from: http://www.ubuntu.com/download/desktop
 
 <img width="500px" src="http://aisel.co/images/wiki/installation_ubuntu/ubuntu-installation-1.png"><br/>
 <img width="500px" src="http://aisel.co/images/wiki/installation_ubuntu/ubuntu-installation-2.png"><br/>

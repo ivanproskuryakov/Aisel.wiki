@@ -17,25 +17,27 @@ sudo tasksel install lamp-server
 ```
 <img src="http://aisel.co/images/wiki/installation_lamp/lamp-installation-4.png"><br/>
 
-4. Install git
+4. Mongodb
+```
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
+echo "deb http://repo.mongodb.org/apt/ubuntu precise/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list
+sudo apt-get update
+sudo apt-get install -y mongodb-org
+sudo service mongod start
+```
+
+5. Install git
 ```
 sudo apt-get install git
 ```
 
-5. Install php extensions
+6. Install php extensions
 ```
-sudo apt-get install php5-curl php5-intl
+sudo apt-get install php5-curl php5-intl php5-mongo
 ```
 
-6. Install composer
+7. Install composer globally
 ```
 php -r "readfile('https://getcomposer.org/installer');" | php
-```
-
-------------
-5. Add hosts to hosts file
-```
-echo "127.0.0.1 aisel.dev" | sudo tee -a /etc/hosts
-echo "127.0.0.1 admin.aisel.dev" | sudo tee -a /etc/hosts
-echo "127.0.0.1 api.aisel.dev" | sudo tee -a /etc/hosts
+sudo mv composer.phar /usr/local/bin/composer
 ```

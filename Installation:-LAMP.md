@@ -1,6 +1,6 @@
 This article explains how to prepare development on your machine, nowadays Ubuntu/Mac is the best choice for web-development, so the explanation will be based on Ubuntu.
 
-1. First of all launch terminal, it is the main and most important tool
+1. First of all launch terminal, it is the main and most important tool for us
 <img src="http://aisel.co/images/wiki/installation_lamp/lamp-installation-1.png"><br/>
 
 2. Update your system:

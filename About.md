@@ -1,3 +1,5 @@
+## Full-stack based on AngularJS, PHP(Symfony2) & MongoDB
+
 <img width="500px" src="http://aisel.co/images/frontend_product_view.png"><br/>
 http://aisel.co/
 

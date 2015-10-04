@@ -28,8 +28,9 @@ sudo apt-get install php5-curl php5-intl
 ```
 
 6. Install composer
-
-
+```
+php -r "readfile('https://getcomposer.org/installer');" | php
+```
 
 ----
 5. Add hosts to hosts file

@@ -4,7 +4,50 @@ echo "127.0.0.1 aisel.dev" | sudo tee -a /etc/hosts
 echo "127.0.0.1 admin.aisel.dev" | sudo tee -a /etc/hosts
 echo "127.0.0.1 api.aisel.dev" | sudo tee -a /etc/hosts
 ```
-check with 
+then check with 
 ```
 cat /etc/hosts
+```
+
+Next step is to add needed virtual hosts to apache hosts file, type
+```
+nano /etc/apache2/sites-available/000-default.conf
+```
+and put the following in it
+```
+<VirtualHost *:80>
+    ServerAdmin volgodark@gmail.com
+    DocumentRoot /var/www/Aisel/frontend/web/"
+        ServerName aisel.dev
+        <Directory /var/www/Aisel/frontend/web/">
+                Options Indexes FollowSymLinks Includes ExecCGI
+                AllowOverride All
+                Order allow,deny
+                Allow from all
+        </Directory>
+    ErrorLog /var/www/Aisel/aisel.error.log
+    CustomLog /var/www/Aisel/aisel.access.log combined
+</VirtualHost>
+<VirtualHost *:80>
+    ServerAdmin volgodark@gmail.com
+    DocumentRoot "/var/www/Aisel/backend/web/"
+        ServerName admin.aisel.dev
+        <Directory /var/www/Aisel/backend/web/">
+                Options Indexes FollowSymLinks Includes ExecCGI
+                AllowOverride All
+                Order allow,deny
+                Allow from all
+        </Directory>
+</VirtualHost>
+<VirtualHost *:80>
+    ServerAdmin volgodark@gmail.com
+    DocumentRoot /var/www/Aisel/web/"
+        ServerName api.aisel.dev
+        <Directory /var/www/Aisel/web/">
+                Options Indexes FollowSymLinks Includes ExecCGI
+                AllowOverride All
+                Order allow,deny
+                Allow from all
+        </Directory>
+</VirtualHost>
 ```

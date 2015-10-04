@@ -1,16 +1,16 @@
 This article explains how to prepare development on your machine, nowadays Ubuntu/Mac is the best choice for web-development, so the explanation will be based on Ubuntu.
 
-1.First of all launch terminal, it is the main and most important tool
+1. First of all launch terminal, it is the main and most important tool
 <img src="http://aisel.co/images/wiki/installation_lamp/lamp-installation-1.png"><br/>
 
-2.Update your system:
+2. Update your system:
 ```
 sudo apt-get update && sudo apt-get upgrade
 ```
 <img src="http://aisel.co/images/wiki/installation_lamp/lamp-installation-2.png"><br/>
 <img src="http://aisel.co/images/wiki/installation_lamp/lamp-installation-3.png"><br/>
 
-3.Install LAMP server using tasksell:
+3. Install LAMP server using tasksell:
 ```
 sudo apt-get install tasksel
 sudo tasksel install lamp-server

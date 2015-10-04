@@ -32,7 +32,7 @@ sudo apt-get install php5-curl php5-intl
 php -r "readfile('https://getcomposer.org/installer');" | php
 ```
 
-----
+------------
 5. Add hosts to hosts file
 ```
 echo "127.0.0.1 aisel.dev" | sudo tee -a /etc/hosts

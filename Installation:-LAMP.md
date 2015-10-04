@@ -16,3 +16,25 @@ sudo apt-get install tasksel
 sudo tasksel install lamp-server
 ```
 <img src="http://aisel.co/images/wiki/installation_lamp/lamp-installation-4.png"><br/>
+
+4. Install git
+```
+sudo apt-get install git
+```
+
+5. Install php extensions
+```
+sudo apt-get install php5-curl php5-intl
+```
+
+6. Install composer
+
+
+
+----
+5. Add hosts to hosts file
+```
+echo "127.0.0.1 aisel.dev" | sudo tee -a /etc/hosts
+echo "127.0.0.1 admin.aisel.dev" | sudo tee -a /etc/hosts
+echo "127.0.0.1 api.aisel.dev" | sudo tee -a /etc/hosts
+```

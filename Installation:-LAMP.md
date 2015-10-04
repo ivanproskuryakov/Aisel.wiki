@@ -3,12 +3,12 @@ This article explains how to prepare development on your machine, nowadays Ubunt
 1. First of all launch terminal, it is the main and most important tool
 --image1<br/>
 
-2. Update your system with:<br/>
+2. Update your system with:
 ```sudo apt-get update && sudo apt-get upgrade```
 --image2<br/>
 --image3<br/>
 
-3. Install LAMP server with tasksell:<br/>
+3. Install LAMP server with tasksell:
 ```
 sudo apt-get install tasksel
 sudo tasksel install lamp-server

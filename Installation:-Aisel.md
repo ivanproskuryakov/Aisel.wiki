@@ -11,7 +11,7 @@ cat /etc/hosts
 
 Next step is to add needed virtual hosts to apache hosts file, type
 ```
-nano /etc/apache2/sites-available/000-default.conf
+sudo nano /etc/apache2/sites-available/000-default.conf
 ```
 and put the following in it
 ```

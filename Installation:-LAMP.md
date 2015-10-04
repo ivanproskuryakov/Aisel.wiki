@@ -4,7 +4,9 @@ This article explains how to prepare development on your machine, nowadays Ubunt
 --image1<br/>
 
 2. Update your system with:
-```sudo apt-get update && sudo apt-get upgrade```
+```
+sudo apt-get update && sudo apt-get upgrade
+```
 --image2<br/>
 --image3<br/>
 

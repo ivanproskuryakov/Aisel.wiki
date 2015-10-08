@@ -82,7 +82,6 @@ Finish installation with
 ```
 php app/console aisel:install
 ```
-<img src="http://aisel.co/images/wiki/installation_aisel/installation-4.png">
 <img src="http://aisel.co/images/wiki/installation_aisel/installation-5.png"><br/>
 
 Do not forget to give permissions to following directories

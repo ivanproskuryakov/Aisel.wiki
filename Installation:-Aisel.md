@@ -57,9 +57,22 @@ Give permissions to "/var/www/" with
 chmod 777 /var/www/
 ```
 
-Move to to "/var/www/" with
+Move to "/var/www/" with
 ```
 cd /var/www/
 ```
+
+and clone repo with git clone
+```
+git clone git@github.com:ivanproskuryakov/Aisel.git
+
+```
 In case if you would have problem with accessing gitgub, follow this manual it is easy:<br/>
 https://help.github.com/articles/generating-ssh-keys/#platform-linux
+
+
+cd to Aisel and run "composer install"
+```
+cd Aisel
+composer install
+```

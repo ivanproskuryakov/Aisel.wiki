@@ -8,6 +8,8 @@ then check with
 ```
 cat /etc/hosts
 ```
+<img src="http://aisel.co/images/wiki/installation_aisel/installation-1.png"><br/>
+
 
 Next step is to add needed virtual hosts to apache hosts file, type
 ```
@@ -88,8 +90,6 @@ sudo chmod -R 777 app/var/
 sudo chmod -R 777 app/logs/
 sudo chmod -R 777 web/media/
 ```
-<img src="http://aisel.co/images/wiki/installation_aisel/installation-1.png"><br/>
-<img src="http://aisel.co/images/wiki/installation_aisel/installation-2.png"><br/>
 <img src="http://aisel.co/images/wiki/installation_aisel/installation-3.png"><br/>
 <img src="http://aisel.co/images/wiki/installation_aisel/installation-4.png"><br/>
 <img src="http://aisel.co/images/wiki/installation_aisel/installation-5.png"><br/>

@@ -19,11 +19,11 @@ sudo tasksel install lamp-server
 
 Mongodb
 ```
-sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
-echo "deb http://repo.mongodb.org/apt/ubuntu precise/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list
+sudo apt-get remove mongodb-org
+echo "deb http://repo.mongodb.org/apt/debian wheezy/mongodb-org/3.0 main" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list
 sudo apt-get update
-sudo apt-get install -y mongodb-org
-sudo service mongod start
+sudo apt-get install mongodb-org 
+service mongod status
 ```
 
 Install git
@@ -40,4 +40,13 @@ Install composer globally
 ```
 php -r "readfile('https://getcomposer.org/installer');" | php
 sudo mv composer.phar /usr/local/bin/composer
+```
+
+
+Install Node.js,NPM,Bower,Grunt
+```
+sudo apt-get install nodejs-legacy
+sudo apt-get install npm
+sudo npm install bower -g
+sudo npm install -g grunt-cli 
 ```

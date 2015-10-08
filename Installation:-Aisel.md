@@ -68,9 +68,9 @@ and clone repo with git clone
 ```
 git clone git@github.com:ivanproskuryakov/Aisel.git
 ```
+<img src="http://aisel.co/images/wiki/installation_aisel/installation-3.png"><br/>
 In case if you would have problem with accessing gitgub, follow this manual it is easy:<br/>
 https://help.github.com/articles/generating-ssh-keys/#platform-linux
-
 
 cd to Aisel and run "composer install"
 ```
@@ -90,7 +90,7 @@ sudo chmod -R 777 app/var/
 sudo chmod -R 777 app/logs/
 sudo chmod -R 777 web/media/
 ```
-<img src="http://aisel.co/images/wiki/installation_aisel/installation-3.png"><br/>
+
 <img src="http://aisel.co/images/wiki/installation_aisel/installation-4.png"><br/>
 <img src="http://aisel.co/images/wiki/installation_aisel/installation-5.png"><br/>
 <img src="http://aisel.co/images/wiki/installation_aisel/installation-6.png"><br/>

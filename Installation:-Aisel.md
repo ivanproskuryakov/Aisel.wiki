@@ -88,3 +88,11 @@ sudo chmod -R 777 app/var/
 sudo chmod -R 777 app/logs/
 sudo chmod -R 777 web/media/
 ```
+<img src="http://aisel.co/images/wiki/installation_aisel/installation-1.png"><br/>
+<img src="http://aisel.co/images/wiki/installation_aisel/installation-2.png"><br/>
+<img src="http://aisel.co/images/wiki/installation_aisel/installation-3.png"><br/>
+<img src="http://aisel.co/images/wiki/installation_aisel/installation-4.png"><br/>
+<img src="http://aisel.co/images/wiki/installation_aisel/installation-5.png"><br/>
+<img src="http://aisel.co/images/wiki/installation_aisel/installation-6.png"><br/>
+<img src="http://aisel.co/images/wiki/installation_aisel/installation-7.png"><br/>
+<img src="http://aisel.co/images/wiki/installation_aisel/installation-8.png"><br/>

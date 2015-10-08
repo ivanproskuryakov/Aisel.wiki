@@ -17,14 +17,14 @@ and put the following in it
 ```
 <VirtualHost *:80>
     ServerAdmin volgodark@gmail.com
-    DocumentRoot /var/www/Aisel/frontend/web/"
-        ServerName aisel.dev
-        <Directory /var/www/Aisel/frontend/web/">
+    DocumentRoot "/var/www/Aisel/frontend/web/"
+      ServerName aisel.dev
+      <Directory /var/www/Aisel/frontend/web/>
                 Options Indexes FollowSymLinks Includes ExecCGI
                 AllowOverride All
                 Order allow,deny
                 Allow from all
-        </Directory>
+      </Directory>
     ErrorLog /var/www/Aisel/aisel.error.log
     CustomLog /var/www/Aisel/aisel.access.log combined
 </VirtualHost>
@@ -32,7 +32,7 @@ and put the following in it
     ServerAdmin volgodark@gmail.com
     DocumentRoot "/var/www/Aisel/backend/web/"
         ServerName admin.aisel.dev
-        <Directory /var/www/Aisel/backend/web/">
+        <Directory /var/www/Aisel/backend/web/>
                 Options Indexes FollowSymLinks Includes ExecCGI
                 AllowOverride All
                 Order allow,deny
@@ -41,9 +41,9 @@ and put the following in it
 </VirtualHost>
 <VirtualHost *:80>
     ServerAdmin volgodark@gmail.com
-    DocumentRoot /var/www/Aisel/web/"
+    DocumentRoot "/var/www/Aisel/web/"
         ServerName api.aisel.dev
-        <Directory /var/www/Aisel/web/">
+        <Directory /var/www/Aisel/web/>
                 Options Indexes FollowSymLinks Includes ExecCGI
                 AllowOverride All
                 Order allow,deny

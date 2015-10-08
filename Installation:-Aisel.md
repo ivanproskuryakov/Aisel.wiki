@@ -51,3 +51,13 @@ and put the following in it
         </Directory>
 </VirtualHost>
 ```
+
+Give permissions to "/var/www/" with
+```
+chmod 777 /var/www/
+```
+
+Move to to "/var/www/" with
+```
+cd /var/www/
+```

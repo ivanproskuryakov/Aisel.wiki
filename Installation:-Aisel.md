@@ -61,3 +61,5 @@ Move to to "/var/www/" with
 ```
 cd /var/www/
 ```
+In case if you would have problem with accessing gitgub, follow this manual it is easy:<br/>
+https://help.github.com/articles/generating-ssh-keys/#platform-linux

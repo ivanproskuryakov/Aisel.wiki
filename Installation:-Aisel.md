@@ -65,7 +65,6 @@ cd /var/www/
 and clone repo with git clone
 ```
 git clone git@github.com:ivanproskuryakov/Aisel.git
-
 ```
 In case if you would have problem with accessing gitgub, follow this manual it is easy:<br/>
 https://help.github.com/articles/generating-ssh-keys/#platform-linux

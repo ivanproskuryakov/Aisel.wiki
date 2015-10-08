@@ -8,13 +8,13 @@ Update your system:
 sudo apt-get update && sudo apt-get upgrade
 ```
 <img src="http://aisel.co/images/wiki/installation_lamp/lamp-installation-2.png"><br/>
-<img src="http://aisel.co/images/wiki/installation_lamp/lamp-installation-3.png"><br/>
 
 Install LAMP server using tasksell:
 ```
 sudo apt-get install tasksel
 sudo tasksel install lamp-server
 ```
+<img src="http://aisel.co/images/wiki/installation_lamp/lamp-installation-3.png"><br/>
 <img src="http://aisel.co/images/wiki/installation_lamp/lamp-installation-4.png"><br/>
 
 Mongodb

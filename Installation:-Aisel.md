@@ -75,3 +75,16 @@ cd to Aisel and run "composer install"
 cd Aisel
 composer install
 ```
+
+Finish installation with
+```
+php app/console aisel:install
+```
+
+Do not forget to give permissions to following directories
+```
+sudo chmod -R 777 app/cache/
+sudo chmod -R 777 app/var/
+sudo chmod -R 777 app/logs/
+sudo chmod -R 777 web/media/
+```

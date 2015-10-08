@@ -15,7 +15,7 @@ sudo apt-get install tasksel
 sudo tasksel install lamp-server
 ```
 <img src="http://aisel.co/images/wiki/installation_lamp/lamp-installation-3.png"><br/>
-Once this step is done you will have apache server with PHP installed, open browser and type http://localhost/ to check
+Once this step is done you will have apache server with PHP installed, open browser and type [http://localhost/](http://localhost/) to check
 <img src="http://aisel.co/images/wiki/installation_lamp/lamp-installation-4.png"><br/>
 
 Mongodb

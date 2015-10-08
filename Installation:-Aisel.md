@@ -92,4 +92,6 @@ sudo chmod -R 777 app/logs/
 sudo chmod -R 777 web/media/
 ```
 <img src="http://aisel.co/images/wiki/installation_aisel/installation-7.png"><br/>
+
+Open browser and check [http://aisel.dev](http://aisel.dev)
 <img src="http://aisel.co/images/wiki/installation_aisel/installation-8.png"><br/>

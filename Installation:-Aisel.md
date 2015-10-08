@@ -82,6 +82,7 @@ Finish installation with
 ```
 php app/console aisel:install
 ```
+<img src="http://aisel.co/images/wiki/installation_aisel/installation-4.png"><br/>
 
 Do not forget to give permissions to following directories
 ```
@@ -90,8 +91,6 @@ sudo chmod -R 777 app/var/
 sudo chmod -R 777 app/logs/
 sudo chmod -R 777 web/media/
 ```
-
-<img src="http://aisel.co/images/wiki/installation_aisel/installation-4.png"><br/>
 <img src="http://aisel.co/images/wiki/installation_aisel/installation-5.png"><br/>
 <img src="http://aisel.co/images/wiki/installation_aisel/installation-6.png"><br/>
 <img src="http://aisel.co/images/wiki/installation_aisel/installation-7.png"><br/>

@@ -18,6 +18,12 @@ sudo tasksel install lamp-server
 Once this step is done you will have apache server with PHP installed, open browser and type [http://localhost/](http://localhost/) to check
 <img src="http://aisel.co/images/wiki/installation_lamp/lamp-installation-4.png"><br/>
 
+Enable mod_rewrite and restart apache
+```
+sudo a2enmod rewrite
+service apache2 restart
+```
+
 Mongodb
 ```
 sudo apt-get remove mongodb-org

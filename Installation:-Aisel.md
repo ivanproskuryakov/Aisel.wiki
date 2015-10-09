@@ -93,5 +93,19 @@ sudo chmod -R 777 web/media/
 ```
 <img src="http://aisel.co/images/wiki/installation_aisel/installation-7.png"><br/>
 
-Open browser and check [http://aisel.dev](http://aisel.dev)
+Once installation is done check that everything is works:
+Frontend: <br/>
+URL: [http://aisel.dev](http://aisel.dev)<br/>
+Username: frontenduser<br/>
+Password: frontenduser<br/>
 <img src="http://aisel.co/images/wiki/installation_aisel/installation-8.png"><br/>
+
+Backend: <br/>
+URL: [http://admin.aisel.dev/en/](http://admin.aisel.dev/en/)<br/>
+Username: backenduser<br/>
+Password: backenduser<br/>
+<img src="http://aisel.co/images/wiki/installation_aisel/installation-9.png"><br/>
+API: <br/>
+URL: [http://api.aisel.dev/](http://api.aisel.dev/)<br/>
+you will see that the error: "No route found for "GET /"" there is nothing wrong with this, API doesn't have a route for "/"
+<img src="http://aisel.co/images/wiki/installation_aisel/installation-10.png"><br/>

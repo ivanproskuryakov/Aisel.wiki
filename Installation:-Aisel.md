@@ -93,7 +93,7 @@ sudo chmod -R 777 web/media/
 ```
 <img src="http://aisel.co/images/wiki/installation_aisel/installation-7.png"><br/>
 
-Once installation is done check that application is working without issue:<br/>
+Once installation is done you may check that application is working by accessing following hosts<br/>
 **Frontend** <br/>
 URL: [http://aisel.dev](http://aisel.dev)<br/>
 Username: frontenduser<br/>

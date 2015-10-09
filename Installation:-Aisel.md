@@ -4,7 +4,7 @@ echo "127.0.0.1 aisel.dev" | sudo tee -a /etc/hosts
 echo "127.0.0.1 admin.aisel.dev" | sudo tee -a /etc/hosts
 echo "127.0.0.1 api.aisel.dev" | sudo tee -a /etc/hosts
 ```
-then check with 
+and check with following
 ```
 cat /etc/hosts
 ```
@@ -15,7 +15,8 @@ Next step is to add needed virtual hosts to apache hosts file, type
 ```
 sudo nano /etc/apache2/sites-available/000-default.conf
 ```
-and put the following in it
+and put following settings for frontend,backend and API. 
+Aisel's backend,frontend & API are independent, it makes code and project more flexible and scalable which is the best strategy for huge applications.
 ```
 <VirtualHost *:80>
     ServerAdmin volgodark@gmail.com

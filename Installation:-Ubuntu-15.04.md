@@ -1,4 +1,4 @@
-Installing Ubuntu on Virtualbox, download at http://www.ubuntu.com/download/desktop
+Installing Ubuntu on Virtualbox, download at http://www.ubuntu.com/download/desktop and follow the screenshots bellow.
 
 <img width="500px" src="http://aisel.co/images/wiki/installation_ubuntu/ubuntu-installation-1.png"><br/>
 <img width="500px" src="http://aisel.co/images/wiki/installation_ubuntu/ubuntu-installation-2.png"><br/>
@@ -21,3 +21,5 @@ Installing Ubuntu on Virtualbox, download at http://www.ubuntu.com/download/desk
 <img width="500px" src="http://aisel.co/images/wiki/installation_ubuntu/ubuntu-installation-19.png"><br/>
 <img width="500px" src="http://aisel.co/images/wiki/installation_ubuntu/ubuntu-installation-20.png"><br/>
 <img width="500px" src="http://aisel.co/images/wiki/installation_ubuntu/ubuntu-installation-21.png"><br/>
+
+In the end you will have the best system for web-development :+1: 

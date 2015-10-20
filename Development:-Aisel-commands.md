@@ -1,6 +1,6 @@
 **Install all demo data** (check [http://ecommerce.aisel.co/](http://ecommerce.aisel.co/))
 ```
-php app/console doctrine:mongodb:schema:update
+php app/console doctrine:mongodb:fixtures:load
 ```
 
 **Install(Reinstall) Aisel** (installs frontend dependencies with Bower & loads demo data)

@@ -18,18 +18,18 @@ php app/console aisel:sitemap:generate
 php app/console aisel:install:files 
 ```
 
-**Testing Frontend with Protractor**
+**Testing Frontend with Protractor** - http://angular.github.io/protractor/#/
 ```
 protractor frontend/protractor/conf.js
 protractor backend/protractor/conf.js
 ```
 
-**PHPUnit**<br/>
+**PHPUnit**<br/> - https://phpunit.de/
 ```
 bin/phpunit -c app src/
 ```
 
-**PHPSpec**<br/>
+**PHPSpec**<br/> - http://phpspec.net/
 ```
 bin/phpspec run
 ```

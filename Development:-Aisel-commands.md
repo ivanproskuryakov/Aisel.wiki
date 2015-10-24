@@ -24,12 +24,12 @@ protractor frontend/protractor/conf.js
 protractor backend/protractor/conf.js
 ```
 
-**[PHPUnit](https://phpunit.de/) <br/>**<br/>
+**PHPUnit**<br/>
 ```
 bin/phpunit -c app src/
 ```
 
-**[PHPSpec](http://phpspec.net/)**<br/>
+**PHPSpec**<br/>
 ```
 bin/phpspec run
 ```

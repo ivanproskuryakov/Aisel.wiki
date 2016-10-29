@@ -66,7 +66,9 @@ chmod 777 /var/www/
 
 Move to "/var/www/" with
 
+```
 cd /var/www/
+```
 
 and clone repo with git clone
 
@@ -100,16 +102,19 @@ sudo chmod -R 777 web/media/
 ```
 
 Once installation is done you may check that application is working by accessing following hosts:
-Frontend
-URL: http://aisel.dev
-Username: frontenduser
-Password: frontenduser
+**Frontend**
 
-Backend
-URL: http://admin.aisel.dev/en/
-Username: backenduser
-Password: backenduser
+* URL: http://aisel.dev
+* Username: frontenduser
+* Password: frontenduser
 
-API
-URL: http://api.aisel.dev/
+**Backend**
+
+* URL: http://admin.aisel.dev/en/
+* Username: backenduser
+* Password: backenduser
+
+**API**
+
+* URL: http://api.aisel.dev/
 you will see that the error: "No route found for "GET /"" there is nothing wrong with this, API doesn't have a route for "/" 
